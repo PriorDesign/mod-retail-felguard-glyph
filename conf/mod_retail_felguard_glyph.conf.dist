@@ -1,0 +1,59 @@
+[worldserver]
+
+########################################
+# Retail Felguard Glyph Configuration
+########################################
+
+#
+#    RetailFelguardGlyph.Enable
+#        Description: Enable or disable the Retail Felguard Glyph module.
+#                     When enabled, summoning a Felguard will randomly equip a valid
+#                     two-handed weapon from the Warlock's bags.
+#        Default:     1 - (Enabled)
+#                     0 - (Disabled)
+
+RetailFelguardGlyph.Enable = 1
+
+#
+#    RetailFelguardGlyph.IgnoreGlyph
+#        Description: Ignore the requirement of having Glyph of Felguard (Spell 56246) equipped.
+#                     1 - Enabled for all Warlocks regardless of equipped glyphs.
+#                     0 - Only activates when the Warlock has Glyph of Felguard equipped.
+#        Default:     1 - (Ignore Glyph)
+
+RetailFelguardGlyph.IgnoreGlyph = 1
+
+#
+#    RetailFelguardGlyph.Announce
+#        Description: Announce module presence to players on login.
+#        Default:     0 - (Disabled)
+#                     1 - (Enabled)
+
+RetailFelguardGlyph.Announce = 0
+
+#
+#    RetailFelguardGlyph.AllowOneHanded
+#        Description: Allow one-handed axes, swords, and maces in addition to two-handed weapons.
+#        Default:     0 - (Disabled, Retail standard: 2H Axes/Swords/Maces/Polearms only)
+#                     1 - (Enabled)
+
+RetailFelguardGlyph.AllowOneHanded = 0
+
+#
+#    RetailFelguardGlyph.AvoidRepeat
+#        Description: Avoid selecting the exact same weapon twice in a row if multiple
+#                     valid weapons are present in the player's bags.
+#        Default:     1 - (Enabled)
+#                     0 - (Disabled)
+
+RetailFelguardGlyph.AvoidRepeat = 1
+
+#
+#    RetailFelguardGlyph.OffhandShield.Enable
+#        Description: Enable or disable random offhand shield transmog from the Warlock's bags.
+#                     (Requires HD model patch with offhand shield attachment point support)
+#        Default:     1 - (Enabled)
+#                     0 - (Disabled)
+
+RetailFelguardGlyph.OffhandShield.Enable = 1
+
