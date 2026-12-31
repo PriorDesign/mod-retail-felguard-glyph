@@ -6,6 +6,8 @@
 
 只需要将双手武器、单手+副手盾牌（可选）物品加入背包，武器幻化即会在每次召唤恶魔卫士时随机更换。
 
+![Screenshot](https://github.com/user-attachments/assets/a37690e9-c966-4fa4-8c38-0de00efa125d)
+
 ## 使用方法
 
 1. 克隆仓库到 `azerothcore-wotlk` 官方源码的 `modules` 目录。
