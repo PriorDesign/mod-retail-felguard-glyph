@@ -2,7 +2,7 @@
 
 **English** | [中文](README_CN.md)
 
-An AzerothCore module that implements the retail WoW feature where a Warlock's Felguard dynamically switches its weapon transmog based on the two-handed weapons in the player's bags.
+A module for AzerothCore-wotlk that implements the retail WoW feature where a Warlock's Felguard dynamically switches its weapon transmog based on the two-handed weapons in the player's bags.
 
 Simply place two-handed weapons—or one-handed weapons with offhand shields (optional)—into your bags, and your Felguard's weapon appearance will randomly change each time you summon it.
 
