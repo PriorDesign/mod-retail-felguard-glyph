@@ -6,6 +6,8 @@ An AzerothCore module that implements the retail WoW feature where a Warlock's F
 
 Simply place two-handed weapons—or one-handed weapons with offhand shields (optional)—into your bags, and your Felguard's weapon appearance will randomly change each time you summon it.
 
+![Screenshot](https://github.com/user-attachments/assets/a37690e9-c966-4fa4-8c38-0de00efa125d)
+
 ## How to Use
 
 1. Clone this repository into the `modules` directory of the official `azerothcore-wotlk` source code.
